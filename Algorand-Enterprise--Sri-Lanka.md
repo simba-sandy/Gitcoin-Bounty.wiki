@@ -1,7 +1,9 @@
 **About Algorand:**
 
 Algorand is a blockchain network built for decentralization, scalability, and security. It runs on a “Pure proof of stake” consensus. The transaction throughput of Algorand is on par with large payment and financial networks. Algorand Vritual Machine (AVM) aims to make blockchain development more accessible.
+
 **Technical description:**
+
 The consensus protocol of Algorand has 2 key features which make it tolerate an arbitrary number of malicious users: 1. The users who certify each block are secretly and individually selected. The adversary does not know which users he needs to corrupt. 2. By the time the adversary realizes the users selected, the selected users would have already certified a block. A new set of users are selected for every block.
 
 Implementation of ‘Pure- Proof of Stake’ consensus: A new block is added in 2 phases:
